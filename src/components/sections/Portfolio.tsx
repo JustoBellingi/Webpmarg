@@ -67,8 +67,8 @@ function CabinsShowcase({ cabins }: { cabins: Project[] }) {
             <span className="text-white/50">Una misma idea: que te reserven directo.</span>
           </h3>
           <p className="text-white/70 text-lg leading-relaxed mb-8">
-            De Caviahue a Mar del Plata, diseñamos webs para cabañas que muestran cada rincón y llevan las
-            consultas directo a tu WhatsApp, sin intermediarios.
+            Diseñamos webs para cabañas que muestran cada rincón y llevan las consultas directo a tu
+            WhatsApp, sin intermediarios.
           </p>
 
           <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-4 mb-10">

@@ -68,10 +68,15 @@ const config: Config = {
           from: { transform: "translateX(0)" },
           to: { transform: "translateX(-50%)" },
         },
+        "chat-in": {
+          from: { opacity: "0", transform: "translateY(12px) scale(0.98)" },
+          to: { opacity: "1", transform: "none" },
+        },
       },
       animation: {
         float: "float 6s ease-in-out infinite",
         marquee: "marquee 40s linear infinite",
+        "chat-in": "chat-in 0.25s ease-out",
       },
     },
   },
