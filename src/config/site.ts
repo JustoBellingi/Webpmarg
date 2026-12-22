@@ -53,6 +53,13 @@ export const PROJECTS = [
     colors: "from-emerald-500 to-teal-700",
   },
   {
+    name: "Cabañas Tierrafiel",
+    category: "Alojamiento",
+    url: "https://www.tierrafiel.com/",
+    image: "/trabajos/tierrafiel.jpg",
+    colors: "from-green-700 to-stone-800",
+  },
+  {
     name: "Cabañas Las Juanas",
     category: "Alojamiento",
     url: "https://caba-alasjuanas.vercel.app/",
