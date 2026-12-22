@@ -1,8 +1,5 @@
-import { NAV_LINKS, SITE_DESCRIPTION, SITE_NAME, WHATSAPP_NUMBER, WHATSAPP_URL } from "@/config/site";
+import { NAV_LINKS, SITE_DESCRIPTION, SITE_NAME, WHATSAPP_URL } from "@/config/site";
 import { Logo, WhatsAppIcon } from "@/components/brand";
-
-// 5492216900406 → +54 9 221 690-0406
-const PHONE_LABEL = WHATSAPP_NUMBER.replace(/^(\d{2})(\d)(\d{3})(\d{3})(\d{4})$/, "+$1 $2 $3 $4-$5");
 
 export default function Footer() {
   return (
@@ -35,7 +32,7 @@ export default function Footer() {
             className="inline-flex items-center gap-2 text-sm text-white hover:text-whatsapp transition-colors"
           >
             <WhatsAppIcon className="w-4 h-4" />
-            {PHONE_LABEL}
+            Escribinos por WhatsApp
           </a>
           <p className="mt-2 text-sm">Respondemos en el día.</p>
         </div>
