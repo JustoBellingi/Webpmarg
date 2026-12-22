@@ -8,7 +8,7 @@ import Plans from "@/components/sections/Plans";
 import FAQ from "@/components/sections/FAQ";
 import FinalCTA from "@/components/sections/FinalCTA";
 import Footer from "@/components/sections/Footer";
-import WhatsAppButton from "@/components/WhatsAppButton";
+import ChatBot from "@/components/ChatBot";
 import Reveal from "@/components/Reveal";
 
 export default function Home() {
@@ -36,7 +36,7 @@ export default function Home() {
         </Reveal>
       </main>
       <Footer />
-      <WhatsAppButton />
+      <ChatBot />
     </>
   );
 }
