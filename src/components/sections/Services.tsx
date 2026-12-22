@@ -1,5 +1,6 @@
 import { LayoutTemplate, LifeBuoy, Search, ShoppingBag } from "lucide-react";
 import { SERVICES } from "@/config/site";
+import SectionHeading from "@/components/SectionHeading";
 
 const ICONS = {
   layout: LayoutTemplate,
@@ -12,7 +13,11 @@ export default function Services() {
   return (
     <section id="servicios" className="section-padding">
       <div className="container-custom">
-        <h2 className="text-3xl md:text-4xl font-bold mb-8 sm:mb-12">Qué hacemos</h2>
+        <SectionHeading
+          eyebrow="Servicios"
+          title="Todo lo que tu negocio necesita para estar online"
+          description="Nos ocupamos de la parte técnica para que vos te ocupes de atender a tus clientes."
+        />
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
           {SERVICES.map((service) => {
