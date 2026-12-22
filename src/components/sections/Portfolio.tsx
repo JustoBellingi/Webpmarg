@@ -14,10 +14,12 @@ export default function Portfolio() {
           </p>
         </div>
 
-        {/* En celular es un carrusel horizontal con snap; desde sm, grilla */}
-        <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 overflow-x-auto sm:overflow-visible snap-x snap-mandatory -mx-4 px-4 sm:mx-0 sm:px-0 pb-4 sm:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-          {PROJECTS.map((project) => {
+        {/* En celular es un carrusel horizontal con snap; desde sm, grilla.
+            En escritorio los dos primeros van destacados (mitad de ancho) y el resto en filas de a tres */}
+        <div className="flex sm:grid sm:grid-cols-2 lg:grid-cols-6 gap-4 sm:gap-6 overflow-x-auto sm:overflow-visible snap-x snap-mandatory -mx-4 px-4 sm:mx-0 sm:px-0 pb-4 sm:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          {PROJECTS.map((project, index) => {
             const domain = new URL(project.url).hostname.replace(/^www\./, "");
+            const featured = index < 2;
             return (
               <a
                 key={project.name}
@@ -25,7 +27,7 @@ export default function Portfolio() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Ver el sitio de ${project.name} (se abre en otra pestaña)`}
-                className="group flex flex-col w-[82%] shrink-0 snap-center sm:w-auto rounded-2xl bg-card overflow-hidden shadow-sm ring-1 ring-border transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/10 hover:ring-primary/30"
+                className={`${featured ? "lg:col-span-3" : "lg:col-span-2"} group flex flex-col w-[82%] shrink-0 snap-center sm:w-auto rounded-2xl bg-card overflow-hidden shadow-sm ring-1 ring-border transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/10 hover:ring-primary/30`}
               >
                 {/* Barra de navegador falsa: da contexto de "esto es una web" */}
                 <div className="flex items-center gap-1.5 px-4 py-2.5 border-b bg-muted" aria-hidden="true">
@@ -41,7 +43,7 @@ export default function Portfolio() {
                       src={project.image}
                       alt={`Captura del sitio de ${project.name}`}
                       fill
-                      sizes="(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw"
+                      sizes="(min-width: 1024px) 560px, (min-width: 640px) 50vw, 100vw"
                       className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
                     />
                   ) : (
