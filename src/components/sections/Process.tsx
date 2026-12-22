@@ -1,4 +1,5 @@
 import { PROCESS_STEPS } from "@/config/site";
+import SectionHeading from "@/components/SectionHeading";
 
 // La línea que une los pasos: vertical en celular/tablet, horizontal en desktop
 const CONNECTOR =
@@ -10,7 +11,11 @@ export default function Process() {
   return (
     <section id="proceso" className="section-padding">
       <div className="container-custom">
-        <h2 className="text-3xl md:text-4xl font-bold mb-10 sm:mb-14">Cómo trabajamos</h2>
+        <SectionHeading
+          eyebrow="Cómo trabajamos"
+          title="Cuatro pasos, cero sorpresas"
+          description="Ves tu web antes de pagar. Si no te convence, la seguimos ajustando."
+        />
 
         <ol className="grid lg:grid-cols-4 gap-6 lg:gap-8">
           {PROCESS_STEPS.map((step, i) => (

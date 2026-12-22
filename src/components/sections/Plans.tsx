@@ -1,5 +1,6 @@
 import { Check } from "lucide-react";
 import { PLANS, WHATSAPP_NUMBER } from "@/config/site";
+import SectionHeading from "@/components/SectionHeading";
 
 function planWhatsAppUrl(planName: string) {
   const message = encodeURIComponent(`Hola! Quiero consultar por el plan ${planName} de WEBPMARG.`);
@@ -12,12 +13,12 @@ export default function Plans() {
       <div className="absolute inset-0 bg-dots" aria-hidden="true" />
 
       <div className="container-custom relative">
-        <div className="mb-8 sm:mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold mb-3">Planes</h2>
-          <p className="text-white/60">
-            El precio depende de lo que necesites. Consultanos y te pasamos un presupuesto sin cargo.
-          </p>
-        </div>
+        <SectionHeading
+          dark
+          eyebrow="Planes"
+          title="Elegí cómo querés arrancar"
+          description="El precio depende de lo que necesites. Consultanos y te pasamos un presupuesto sin cargo."
+        />
 
         <div className="grid md:grid-cols-2 gap-6">
           {PLANS.map((plan) => (
